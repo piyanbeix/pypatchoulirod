@@ -31,20 +31,38 @@ void bit_flip() {
     (void)flipped;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int lunar_grove();
-extern "C" void lunar_marble();
-extern "C" void calm_hollow();
-extern "C" void mellow_cove();
-extern "C" void subtle_hollow();
+extern "C" void calm_quartz();
+extern "C" void clever_thorn();
+extern "C" void amber_kite();
 
 int main() {
     divisor_count();
     is_prime();
     small_factorial();
     bit_flip();
-    lunar_marble();
-    calm_hollow();
-    mellow_cove();
-    subtle_hollow();
+    product_range();
+    fibonacci_sum();
+    calm_quartz();
+    clever_thorn();
+    amber_kite();
     return lunar_grove();
 }
